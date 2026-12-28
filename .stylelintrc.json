@@ -1,0 +1,22 @@
+{
+  "rules": {
+    "selector-pseudo-class-no-unknown": [
+      true,
+      {
+        "ignorePseudoClasses": [
+          "focused",
+          "vertical",
+          "horizontal"
+        ]
+      }
+    ],
+    "property-no-unknown": [
+      true,
+      {
+        "ignoreProperties": [
+          "/^-fx-/"
+        ]
+      }
+    ]
+  }
+}
